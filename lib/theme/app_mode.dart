@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class AppTheme {
   // =====================
@@ -73,62 +74,87 @@ class AppTheme {
   // Typography (Cairo للعناوين، Tajawal للنصوص)
   // =====================
   static TextTheme _textTheme(ColorScheme scheme) {
-    // العناوين
-    const cairoBold = TextStyle(
-      fontFamily: 'Cairo',
-      fontWeight: FontWeight.w700,
-    );
-    const cairoSemi = TextStyle(
-      fontFamily: 'Cairo',
-      fontWeight: FontWeight.w600,
-    );
-
-    // النصوص/الملصقات
-    const tajawalReg = TextStyle(
-      fontFamily: 'Tajawal',
-      fontWeight: FontWeight.w400,
-    );
-    const tajawalMed = TextStyle(
-      fontFamily: 'Tajawal',
-      fontWeight: FontWeight.w600,
-    );
-
     return TextTheme(
-      // Display (كبيرة جدًا)
-      displayLarge: cairoBold.copyWith(color: scheme.onSurface, fontSize: 57),
-      displayMedium: cairoBold.copyWith(color: scheme.onSurface, fontSize: 45),
-      displaySmall: cairoBold.copyWith(color: scheme.onSurface, fontSize: 36),
+      // Cairo للعناوين
+      displayLarge: GoogleFonts.cairo(
+        color: scheme.onSurface,
+        fontSize: 42,
+        fontWeight: FontWeight.w700,
+      ),
+      displayMedium: GoogleFonts.cairo(
+        color: scheme.onSurface,
+        fontSize: 36,
+        fontWeight: FontWeight.w700,
+      ),
+      displaySmall: GoogleFonts.cairo(
+        color: scheme.onSurface,
+        fontSize: 30,
+        fontWeight: FontWeight.w700,
+      ),
 
-      // Headline
-      headlineLarge: cairoBold.copyWith(color: scheme.onSurface, fontSize: 32),
-      headlineMedium: cairoBold.copyWith(color: scheme.onSurface, fontSize: 28),
-      headlineSmall: cairoSemi.copyWith(color: scheme.onSurface, fontSize: 24),
+      headlineLarge: GoogleFonts.cairo(
+        color: scheme.onSurface,
+        fontSize: 26,
+        fontWeight: FontWeight.w700,
+      ),
+      headlineMedium: GoogleFonts.cairo(
+        color: scheme.onSurface,
+        fontSize: 22,
+        fontWeight: FontWeight.w700,
+      ),
+      headlineSmall: GoogleFonts.cairo(
+        color: scheme.onSurface,
+        fontSize: 20,
+        fontWeight: FontWeight.w600,
+      ),
 
-      // Title
-      titleLarge: cairoSemi.copyWith(color: scheme.onSurface, fontSize: 22),
-      titleMedium: cairoSemi.copyWith(color: scheme.onSurface, fontSize: 16),
-      titleSmall: cairoSemi.copyWith(
+      titleLarge: GoogleFonts.cairo(
+        color: scheme.onSurface,
+        fontSize: 18,
+        fontWeight: FontWeight.w600,
+      ),
+      titleMedium: GoogleFonts.cairo(
+        color: scheme.onSurface,
+        fontSize: 16,
+        fontWeight: FontWeight.w600,
+      ),
+      titleSmall: GoogleFonts.cairo(
         color: scheme.onSurfaceVariant,
         fontSize: 14,
+        fontWeight: FontWeight.w600,
       ),
 
-      // Body
-      bodyLarge: tajawalReg.copyWith(color: scheme.onSurface, fontSize: 16),
-      bodyMedium: tajawalReg.copyWith(color: scheme.onSurface, fontSize: 14),
-      bodySmall: tajawalReg.copyWith(
+      // Tajawal للنصوص
+      bodyLarge: GoogleFonts.tajawal(
+        color: scheme.onSurface,
+        fontSize: 15,
+        fontWeight: FontWeight.w400,
+      ),
+      bodyMedium: GoogleFonts.tajawal(
+        color: scheme.onSurface,
+        fontSize: 13,
+        fontWeight: FontWeight.w400,
+      ),
+      bodySmall: GoogleFonts.tajawal(
         color: scheme.onSurfaceVariant,
         fontSize: 12,
+        fontWeight: FontWeight.w400,
       ),
 
-      // Label (أزرار/شارات)
-      labelLarge: tajawalMed.copyWith(color: scheme.onSurface, fontSize: 14),
-      labelMedium: tajawalMed.copyWith(
+      labelLarge: GoogleFonts.tajawal(
+        color: scheme.onSurface,
+        fontSize: 13,
+        fontWeight: FontWeight.w600,
+      ),
+      labelMedium: GoogleFonts.tajawal(
         color: scheme.onSurfaceVariant,
         fontSize: 12,
+        fontWeight: FontWeight.w600,
       ),
-      labelSmall: tajawalMed.copyWith(
+      labelSmall: GoogleFonts.tajawal(
         color: scheme.onSurfaceVariant,
         fontSize: 11,
+        fontWeight: FontWeight.w600,
       ),
     );
   }
@@ -146,11 +172,7 @@ class AppTheme {
       foregroundColor: _lightScheme.onSurface,
       elevation: 0,
     ),
-    cardTheme: CardThemeData(
-      color: _lightScheme.surface,
-      elevation: 1,
-      margin: const EdgeInsets.all(8),
-    ),
+    cardTheme: const CardThemeData(elevation: 1, margin: EdgeInsets.all(8)),
     dividerColor: _lightScheme.outline,
     iconTheme: IconThemeData(color: _lightScheme.onSurfaceVariant),
   );
@@ -165,11 +187,7 @@ class AppTheme {
       foregroundColor: _darkScheme.onSurface,
       elevation: 0,
     ),
-    cardTheme: CardThemeData(
-      color: _darkScheme.surface,
-      elevation: 1,
-      margin: const EdgeInsets.all(8),
-    ),
+    cardTheme: const CardThemeData(elevation: 1, margin: EdgeInsets.all(8)),
     dividerColor: _darkScheme.outline,
     iconTheme: IconThemeData(color: _darkScheme.onSurfaceVariant),
   );
