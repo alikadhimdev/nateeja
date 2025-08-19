@@ -23,7 +23,8 @@ class _TabsScreenState extends State<TabsScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("نتيجة")),
+      appBar: AppBar(title: Text(_screens[_currentIndex]["title"])),
+      body: _screens[_currentIndex]["screen"],
       bottomNavigationBar: BottomNavigationBar(
         currentIndex: _currentIndex,
         onTap: (value) {
