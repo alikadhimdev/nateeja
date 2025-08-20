@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:nateeja/screens/login_screen.dart';
+import 'package:nateeja/screens/match_details_screen.dart';
 import 'package:nateeja/screens/tabs_screen.dart';
 import 'package:nateeja/theme/app_mode.dart';
 import 'package:nateeja/theme/theme_provider.dart';
@@ -34,8 +36,12 @@ class MyApp extends StatelessWidget {
         GlobalCupertinoLocalizations.delegate,
       ],
 
-      initialRoute: TabsScreen.screenRout,
-      routes: {TabsScreen.screenRout: (context) => TabsScreen()},
+      initialRoute: TabsScreen.screenRouter,
+      routes: {
+        TabsScreen.screenRouter: (context) => TabsScreen(),
+        LoginScreen.screenRouter: (context) => LoginScreen(),
+        MatchDetailsScreen.screenRouter: (context) => MatchDetailsScreen(),
+      },
     );
   }
 }

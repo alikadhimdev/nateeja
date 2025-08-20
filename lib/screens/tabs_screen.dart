@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:nateeja/screens/home_screen.dart';
-import 'package:nateeja/screens/league_screen.dart';
-import 'package:nateeja/screens/settings_screen.dart';
+import 'home/home_screen.dart';
+import '../screens/league_screen.dart';
+import '../screens/settings_screen.dart';
 
 class TabsScreen extends StatefulWidget {
   const TabsScreen({super.key});
-  static String screenRout = "/tabs";
+  static String screenRouter = "/tabs";
 
   @override
   State<TabsScreen> createState() => _TabsScreenState();

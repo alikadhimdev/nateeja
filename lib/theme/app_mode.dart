@@ -23,7 +23,7 @@ class AppTheme {
     onError: Colors.white,
     errorContainer: Color(0xFFF9DEDC),
     onErrorContainer: Color(0xFF410E0B),
-    surface: Colors.white,
+    surface: Color(0xFFF0F0F0),
     onSurface: Color(0xFF333333),
     onSurfaceVariant: Color(0xFF666666),
     outline: Color(0xFFBDBDBD),
@@ -41,11 +41,11 @@ class AppTheme {
   // =====================
   static const ColorScheme _darkScheme = ColorScheme(
     brightness: Brightness.dark,
-    primary: Color(0xFF64B5F6),
+    primary: Color(0xFF2196F3), // نفس اللون النهاري ليظل حيويًا
     onPrimary: Colors.white,
     primaryContainer: Color(0xFF0B3D91),
     onPrimaryContainer: Color(0xFFD7EFFE),
-    secondary: Color(0xFF81C784),
+    secondary: Color(0xFF4CAF50), // نفس اللون النهاري ليظل حيويًا
     onSecondary: Colors.white,
     secondaryContainer: Color(0xFF2E7D32),
     onSecondaryContainer: Color(0xFFC8E6C9),
@@ -57,8 +57,8 @@ class AppTheme {
     onError: Color(0xFF601410),
     errorContainer: Color(0xFF8C1D18),
     onErrorContainer: Color(0xFFF9DEDC),
-    surface: Color(0xFF1E1E1E),
-    onSurface: Color(0xFFE0E0E0),
+    surface: Color(0xFF1E1E1E), // لون رمادي داكن بدلاً من الأسود النقي
+    onSurface: Color(0xFFF5F5F5), // لون أبيض فاتح جدًا لتحسين التباين
     onSurfaceVariant: Color(0xFF9E9E9E),
     outline: Color(0xFF616161),
     outlineVariant: Color(0xFF3D3D3D),

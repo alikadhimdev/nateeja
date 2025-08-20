@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:nateeja/theme/app_mode.dart';
 
 class ThemeProvider extends ChangeNotifier {
   ThemeMode _themeMode = ThemeMode.dark;
